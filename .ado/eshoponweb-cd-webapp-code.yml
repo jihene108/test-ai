@@ -9,7 +9,7 @@ resources:
 
 variables:
   azureserviceconnection: 'azure subs'
-  webappname: 'eshoponwebleads.azurewebsites'
+  webappname: 'eshoponwebleads'
 
 stages:
 - stage: Deploy
