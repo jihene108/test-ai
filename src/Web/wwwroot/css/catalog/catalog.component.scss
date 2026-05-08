@@ -90,6 +90,67 @@
         margin-top: 1rem;
     }
 
+    &-ai-banner {
+        background: linear-gradient(135deg, $color-warning-brighter 0%, lighten($color-warning, 15%) 100%);
+        padding: 2.5rem 0;
+        margin: 1.5rem 0;
+        box-shadow: 0 2px 8px rgba($color-warning, 0.15);
+    }
+
+    &-ai-content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+
+        @media screen and (max-width: $media-screen-m) {
+            flex-direction: column;
+            text-align: center;
+        }
+    }
+
+    &-ai-text {
+        flex: 1;
+    }
+
+    &-ai-title {
+        font-size: $font-size-xl;
+        font-weight: $font-weight-bold;
+        color: $color-warning-darker;
+        margin: 0 0 0.75rem 0;
+    }
+
+    &-ai-description {
+        font-size: $font-size-m;
+        color: darken($color-warning, 5%);
+        margin: 0;
+        line-height: 1.5;
+    }
+
+    &-ai-button {
+        background-color: $color-warning;
+        border: 0;
+        color: $color-foreground-brighter;
+        font-size: $font-size-m;
+        font-weight: $font-weight-semibold;
+        padding: 0.75rem 2rem;
+        border-radius: 4px;
+        cursor: pointer;
+        transition: all $animation-speed-default;
+        white-space: nowrap;
+
+        &:hover {
+            background-color: $color-warning-dark;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba($color-warning, 0.3);
+            transition: all $animation-speed-default;
+        }
+
+        &:active {
+            transform: translateY(0);
+        }
+    }
+
     &-item {
         margin-bottom: 1.5rem;
         text-align: center;
